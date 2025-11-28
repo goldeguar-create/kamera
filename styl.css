@@ -1,0 +1,258 @@
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  width: 1240px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+.cub {
+  width: 163px;
+  height: 38px;
+  padding-top: 10px;
+}
+.mix {
+  width: 100%;
+  height: 50px;
+  background-color: #f1f1f1;
+  display: flex;
+  gap: 30px;
+}
+.tex {
+  padding-top: 15px;
+  color: #6a6a6a;
+}
+.btn1 {
+  height: 25px;
+  margin-top: 12px;
+  border-radius: 15px;
+  color: rgb(0, 166, 255);
+  border-color: rgb(0, 166, 255);
+}
+.btn2 {
+  height: 25px;
+  margin-top: 12px;
+  border-radius: 5px;
+  background-color: white;
+  border: none;
+  padding: 5px 17px 10px 17px;
+}
+.i {
+  width: 100%;
+}
+.i {
+  width: 100%;
+  padding-right: 200px;
+  background-image: url("./image\ 8\ \(2\).svg");
+}
+.i2 {
+  width: 100%;
+  height: 800px;
+}
+.malumot {
+  background-color: #0e092a;
+  padding-top: 29px;
+  padding-right: 71px;
+  padding-bottom: 41px;
+  /* width: 1000px; */
+  /* height: 130px; */
+  /* margin-left: 120px; */
+  border-radius: 20px;
+  position: relative;
+  margin-bottom: 170px;
+}
+.i3 {
+  width: 250px;
+  height: 240px;
+  position: absolute;
+  top: -137px;
+  left: 15px;
+}
+.a {
+  color: white;
+  text-align: right;
+  /* padding: 29px 71px 103px 357px; */
+  font-size: 22px;
+  /* padding: 25px 65px 95px 345px; */
+}
+.tel {
+  border: 1px solid black;
+  width: 300px;
+  height: 40px;
+  border-radius: 350px;
+  padding-left: 20px;
+  background-color: #c8c1f1;
+  /* margin: 77px 392px 41px 355px; */
+}
+.tel2 {
+  border: 1px solid black;
+  width: 250px;
+  height: 40px;
+  border-radius: 350px;
+  padding-left: 20px;
+  background-color: #c8c1f1;
+  /* margin: 77px 392px 41px 355px; */
+}
+.btn5 {
+  padding: 9px 38px 11px 42px;
+  border-radius: 60px;
+  color: #ffffff;
+  border: none;
+  background-color: #00c5de;
+}
+.div2 {
+  display: flex;
+  justify-content: flex-end;
+  gap: 18px;
+}
+.i4 {
+  width: 56px;
+  height: 56px;
+}
+.malumot2 {
+  background-color: #0e092a;
+  padding: 40px 40px 44px 45px;
+  border-radius: 20px;
+  position: relative;
+  margin-bottom: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.w {
+  width: 366px;
+  color: white;
+  font-size: 22px;
+}
+.it {
+  width: 1100px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px,
+    rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+  margin: auto;
+  border-radius: 20px;
+  padding-bottom: 50px;
+  background-image: url("./Rectangle\ 6.svg");
+  margin-bottom: 268px;
+}
+.h {
+  font-size: 36px;
+  padding-left: 300px;
+  padding-top: 48px;
+  padding-bottom: 35px;
+}
+.s1 {
+  padding-left: 20px;
+}
+.s2 {
+  display: flex;
+  gap: 28px;
+  justify-content: center;
+}
+.in {
+  border: none;
+  border-bottom: 1px solid #bcbcbc;
+}
+.f {
+  padding-left: 410px;
+  font-size: 20px;
+}
+.bosh {
+  margin: 0 58px;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  border-radius: 30px;
+  padding: 18px 603px 95px 34px;
+  margin-bottom: 40px;
+}
+.c {
+  color: #bcbcbc;
+}
+.btn8 {
+  width: 249px;
+  height: 49px;
+  color: white;
+  background-color: #00c5de;
+  border-radius: 60px;
+  padding: 11px 86px;
+  margin-top: 40px;
+  margin-left: 447px;
+  margin-bottom: 50px;
+}
+.kamera {
+  padding-top: 120px;
+  padding-bottom: 406px;
+  background-image: url("./Group\ 86.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.text-box {
+  margin: 0 auto;
+  text-align: center;
+  width: 900px;
+}
+
+.pod {
+  font-size: 64px;
+}
+.btnb {
+  width: 230px;
+  height: 50px;
+  border-radius: 26px;
+  color: white;
+  background-color: #00c5de;
+  display: block;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+.smol-div {
+  width: 360px;
+}
+.ZX {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.ot {
+  display: flex;
+  gap: 40px;
+}
+.yu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.vb {
+  text-align: center;
+}
+
+.il {
+  border-radius: 30px;
+}
+.hh {
+  text-align: center;
+}
+.minim {
+  /* width: 467px; */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.str {
+  font-size: 18px;
+}
+.min {
+  padding-bottom: 20px;
+  font-size: 18px;
+}
+.ott {
+  background-color: #0c0823;
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+}
+.tan {
+  text-align: center;
+  padding-top: 40px;
+}
