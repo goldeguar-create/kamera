@@ -17,6 +17,7 @@
   height: 50px;
   background-color: #f1f1f1;
   display: flex;
+  align-items: center;
   gap: 30px;
 }
 .tex {
@@ -235,7 +236,7 @@
 }
 .minim {
   /* width: 467px; */
-  display: flex;
+
   flex-wrap: wrap;
   gap: 10px;
 }
@@ -253,6 +254,10 @@
   flex-wrap: wrap;
 }
 .tan {
+  display: flex;
   text-align: center;
   padding-top: 40px;
+}
+.ka1 {
+  width: 310px;
 }
